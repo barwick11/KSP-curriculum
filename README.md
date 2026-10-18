@@ -1,0 +1,3 @@
+# KSP Curriculum Mod
+
+An educational Kerbal Space Program mod that guides high-school students through an 8-session, spacecraft-focused physics curriculum. Across ~45-minute sessions, students design and fly their own rockets, learn how orbits work (apoapsis, periapsis, gravity turn, circularization), calculate and spend delta-v with the rocket equation, perform real orbital maneuvers such as raising or lowering apo/peri and changing orbit planes, put KSP's scale and speed in context against the real solar system, tackle hard-problem challenges like escape velocity and why dumping nuclear waste into the Sun is so expensive, and finish with open-ended missions to the Mun/Minmus or space-station building.

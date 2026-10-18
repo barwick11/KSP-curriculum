@@ -1,0 +1,32 @@
+## Ignore Visual Studio temporary files, build results, and IDE settings
+## Standard C# / .NET ignores (based on https://github.com/github/gitignore)
+
+### User-specific files ###
+*.rsuser
+*.suo
+*.user
+*.useros
+*.userprefs
+*.usertasks
+
+### Build results ###
+[Dd]ebug/
+[Rr]elease/
+x64/
+[Bb]in/
+[Oo]bj/
+TestResults/
+TestResult.xml
+artifacts/
+
+### NuGet packages ###
+packages/
+*.nupkg
+project.lock.json
+
+### IDE caches (Visual Studio / Rider) ###
+.vs/
+.idea/
+
+# Note: project folders and documentation are intentionally tracked.
+# GameData/, src/, notes/, README.md, and AGENTS.md are never ignored.
