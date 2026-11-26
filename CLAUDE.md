@@ -3,7 +3,7 @@
 This file supplements the global `~/.claude/CLAUDE.md`. Follow the global 3-layer architecture: directives (`directives/`), orchestration (you), execution (`execution/`, stdlib-only Python). Before doing a task by hand, check `directives/` and `execution/` for one that covers it.
 
 ## What this is
-An educational Kerbal Space Program mod for high-school students: an 8-session classroom curriculum on spacecraft design and orbital mechanics, about 45 minutes of usable time per session. The curriculum is in `notes/session-outline.md` (canonical: sessions 1–6 core, 7–8 open-ended). It must be structured, progressive, fun, and physically accurate ("the universe follows precise rules"). Spacecraft over aircraft.
+An educational Kerbal Space Program mod for high-school students: an 8-session classroom curriculum on spacecraft design and orbital mechanics, about 45 minutes of usable time per session. The curriculum is in `notes/session-outline.md` (canonical: sessions 1–6 core, 7–8 open-ended). It must be structured, progressive, fun, and physically accurate. The course theme, in the instructor's wording, is "the universe follows God's rules exactly"; keep that wording and theme in the mod's text, never a neutral rewording. Spacecraft over aircraft. The agreed class format and design are in `notes/course-plan.md`.
 
 ## Decisions (2026-11-26)
 - **Target:** KSP 1.12.5 (build 03190), stock, **no DLC**, on both the dev machine and classroom machines. Use only stock parts and stock APIs.
