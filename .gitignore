@@ -28,5 +28,30 @@ project.lock.json
 .vs/
 .idea/
 
+### Built mod output (rebuilt by execution/build.py) ###
+GameData/*/Plugins/*.dll
+GameData/*/Plugins/*.pdb
+
+### Secrets, local settings, intermediates ###
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+.tmp/
+__pycache__/
+*.py[cod]
+
+### KSP runtime output (never publish: logs, per-user mod settings) ###
+*.log
+GameData/*/PluginData/
+
+### Never publish KSP/Unity assemblies (proprietary); only our own DLL is built ###
+src/**/*.dll
+
+### Editor and OS noise ###
+.vscode/
+Thumbs.db
+desktop.ini
+
 # Note: project folders and documentation are intentionally tracked.
-# GameData/, src/, notes/, README.md, and AGENTS.md are never ignored.
+# GameData/ (configs, assets), src/, notes/, directives/, execution/ are tracked.

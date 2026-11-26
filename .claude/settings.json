@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python execution/build.py)",
+      "Bash(python execution/build.py *)",
+      "Bash(python execution/ksp_log.py)",
+      "Bash(python execution/ksp_log.py *)",
+      "Bash(python execution/setup_dev_install.py --check)",
+      "Bash(dotnet build *)",
+      "Bash(git status*)",
+      "Bash(git diff*)",
+      "Bash(git log*)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/execution/block_python_stdin.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
